@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marjory’s Group - Personal Profiles</title>
+<style>
+    :root { --card-shadow: 0 15px 35px rgba(164,19,60,0.15); }
+
+    :root { --card-shadow: 0 15px 35px rgba(120, 190, 255, 0.18); }
+
+/* Baby Blue Version for ALL Themes */
+
+/* Former Pink → Soft Powder Blue */
+.theme-pink { 
+    --accent-main: #cfeeff;
+    --accent-gradient: linear-gradient(180deg,#f2fbff 0%,#cfeeff 100%);
+    --accent-dark:#5aa9e6;
+    --accent-light:#f6fcff;
+    --accent-border:#dff3ff;
+}
+
+/* Former Purple → Light Sky Blue */
+.theme-purple { 
+    --accent-main:#bde6ff;
+    --accent-gradient:linear-gradient(180deg,#ecf8ff 0%,#bde6ff 100%);
+    --accent-dark:#4f9ed8;
+    --accent-light:#f3fbff;
+    --accent-border:#d6efff;
+}
+
+/* Former Red → Icy Blue */
+.theme-red { 
+    --accent-main:#a9dbff;
+    --accent-gradient:linear-gradient(180deg,#e8f6ff 0%,#a9dbff 100%);
+    --accent-dark:#3c8dcc;
+    --accent-light:#f0faff;
+    --accent-border:#cceaff;
+}
+
+/* Former Blue → Classic Baby Blue */
+.theme-blue { 
+    --accent-main:#9fd8ff;
+    --accent-gradient:linear-gradient(180deg,#e3f4ff 0%,#9fd8ff 100%);
+    --accent-dark:#2f80c4;
+    --accent-light:#edf8ff;
+    --accent-border:#c8eaff;
+}
+
+/* Former Orange → Mist Blue */
+.theme-orange { 
+    --accent-main:#d6f0ff;
+    --accent-gradient:linear-gradient(180deg,#f4fbff 0%,#d6f0ff 100%);
+    --accent-dark:#6bb6e8;
+    --accent-light:#f8fdff;
+    --accent-border:#e3f6ff;
+}
+    body { font-family:'Segoe UI','Roboto',sans-serif; background:#f9f7f7; display:flex; flex-direction:column; align-items:center; min-height:100vh; margin:0; padding:20px; gap:40px; }
+    .profile-container { background:white; width:100%; max-width:950px; display:flex; border-radius:30px; overflow:hidden; box-shadow:var(--card-shadow); border:1px solid rgba(255,133,161,0.2);}
+    .sidebar { background:var(--accent-gradient); width:320px; padding:50px 30px; display:flex; flex-direction:column; align-items:center; color:white; text-align:center; }
+    .monogram-circle { width:150px; height:150px; background:white; border-radius:50%; display:flex; justify-content:center; align-items:center; color:var(--accent-dark); font-size:64px; font-weight:800; box-shadow:0 8px 20px rgba(0,0,0,0.1); margin-bottom:25px; border:4px solid rgba(255,255,255,0.3);}
+    .sidebar h1 { font-size:22px; margin-bottom:5px; font-weight:800; letter-spacing:0.5px; line-height:1.2;}
+    .sidebar p { opacity:0.9; font-weight:300; }
+    .motto-box { background:rgba(255,255,255,0.15); padding:18px; border-radius:15px; font-size:14px; font-style:italic; line-height:1.6; margin-top:25px; border-left:4px solid white;}
+    .content { flex:1; padding:50px; background-color:#fff; display:grid; grid-template-columns:repeat(2,1fr); gap:25px; align-content:start; }
+    .section-header { grid-column:span 2; color:var(--accent-dark); font-size:13px; font-weight:800; text-transform:uppercase; letter-spacing:2px; border-bottom:2px solid #fff0f3; padding-bottom:8px; margin-top:10px; display:flex; align-items:center; gap:10px;}
+    .field { display:flex; flex-direction:column; }
+    .field.full { grid-column:span 2;}
+    .label { font-size:11px; color:#b1b1b1; font-weight:700; margin-bottom:4px; text-transform:uppercase;}
+    .value { font-size:15px; color:#333; font-weight:600;}
+    .highlight-box { grid-column:span 2; background:var(--accent-light); padding:20px; border-radius:18px; color:#444; line-height:1.6; font-size:14px; border:1px solid var(--accent-border);}
+    .crush-pill { background:var(--accent-main); color:white; padding:4px 12px; border-radius:20px; font-size:14px; display:inline-block;}
+    @media (max-width:900px){ .profile-container { flex-direction:column; max-width:500px;} .sidebar { width:auto; padding:40px 20px;} .content { grid-template-columns:1fr; padding:30px;} .section-header, .field, .highlight-box { grid-column:span 1; } }
+</style>
+</head>
+<body>
+
+<!-- MARJORIE -->
+<div class="profile-container theme-pink">
+        <div class="sidebar">
+            <div class="monogram-circle">MB</div>
+          <h1 class="name-darkblue">Marjorie L. Bacunawa</h1>
+            <p>BSHM Student</p>
+            <div class="motto-box">“Stay positive and trust God’s plan.”</div>
+            <div style="margin-top: auto; padding-top: 30px; font-size: 12px; opacity: 0.8;"> 📍Antipolo City, Philippines</div>
+    </div>
+    <div class="content">
+        <div class="section-header"><span>🦋</span> Basic Information</div>
+        <div class="field"><span class="label">Age</span><span class="value">19 Years Old</span></div>
+        <div class="field"><span class="label">Birthday</span><span class="value">October 8, 2006</span></div>
+        <div class="field"><span class="label">Birth Place</span><span class="value">Antipolo City</span></div>
+        <div class="field"><span class="label">Crush</span><span class="value"><span class="crush-pill">Cristalin Bigornia</span></span></div>
+        <div class="field full"><span class="label">Current Address</span><span class="value">56 Sto Niño St. Barangay San Jose, Antipolo City
+
+</span></div>
+        <div class="section-header"><span>✨</span> Hobbies & Skills</div>
+        <div class="field"><span class="label">Primary Hobby</span><span class="value">Watching Movies</span></div>
+        <div class="field"><span class="label">Talents</span><span class="value">Singing</span></div>
+        <div class="section-header"><span>👩🏻‍🍳</span> Career Aspirations</div>
+        <div class="field full"><span class="label">Dream Course</span><span class="value" style="color:var(--accent-dark); font-size:18px;">B.S. In Hospitality Management</span></div>
+        <div class="highlight-box"><strong>Why I chose this path:</strong><br>I chose BSHM because I love serving others and creating great experiences. The course offers career opportunities locally and abroad, from hotels to events. It has a good work environment, strong growth potential—especially in the Philippines’ tourism sector—and hands-on training to build real-world skills.</div>
+        <div class="section-header"><span>🏠</span> Family<
+        div class="field"><span class="label">Mother / Work</span><span class="value">Ash Magan –None </span></div>
+        <div class="field"><span</div>
+    </div>
+</div>
+
+        
+  </ span></div>
+  
+<!-- LORIEL -->
+<div class="profile-container theme-purple">
+    <div class="sidebar" data-name="Loriel M. Bajado">
+        <div class="sidebar">
+            <div class="monogram-circle">LB</div>
+        <h1>Loriel M. Bajado</h1>
+        <p>BSHM Student</p>
+        <div class="motto-box"> "Do your best and God will do the rest."</div>
+        <div style="margin-top:auto; padding-top:30px; font-size:12px; opacity:0.8;">📍#44 Lot 2 Valencia St., Sitio El Dorado, Barangay San Jose, Antipolo City</div>
+    </div>
+     <div class="content">
+        <div class="section-header"><span>🦋</span> Basic Information</div>
+        <div class="field"><span class="label">Age</span><span class="value">18 Years Old</span></div>
+        <div class="field"><span class="label">Birthday</span><span class="value">October 8, 2007</span></div>
+        <div class="field"><span class="label">Birth Place</span><span class="value">Pasig City</span></div>
+        <div class="field"><span class="label">Crush</span><span class="value"><span class="crush-pill">None</span></span></div>
+        <div class="section-header"><span>✨</span> Hobbies & Skills</div>
+        <div class="field"><span class="label">Primary Hobby</span><span class="value">Listening to music, reading novels, and watching any kind of movie</span></div>
+        <div class="field"><span class="label">Talent</span><span class="value">Singing</span></div>
+        <div class="section-header"><span>👩🏻‍🍳</span> Career Aspirations</div>
+        <div class="field full"><span class="label">Dream Course</span><span class="value" style="color:var(--accent-dark); font-size:18px;">B.S. in Hospitality Management</span></div>
+        <div class="highlight-box"><strong>I chose Hospitality Management because I am passionate about creating memorable experiences for people. The industry’s emphasis on creating warm and welcoming environments—whether in hotels, restaurants, or events—aligns with my values. I am excited to learn about managing hotels, events, and services that make a difference in people’s lives.</div>
+        <div class="section-header"><span>🏠</span> Family</div>
+        <div class="field"><span class="label">Father / Work</span><span class="value">Baltazar D. Bajado – Autodetailer </span></div>
+        <div class="field"><span class="label">Mother / Work</span><span class="value">Medellen G. Maluto — Housewife</span></div>
+    </div>
+</div>
+
+<!-- MARIANNE -->
+<div class="profile-container theme-red">
+    <div class="sidebar" data-name="Marianne Scheena P. Paralejas">
+         <div class="sidebar">
+            <div class="monogram-circle">MP</div>
+        <h1>Marianne Scheena P. Paralejas</h1>
+        <p>BSHM Student</p>
+        <div class="motto-box">“Keep going, even when it’s hard.”</div>
+        <div style="margin-top:auto; padding-top:30px; font-size:12px; opacity:0.8;">📍108 G Natividad Putol Street </div>
+     </div>
+    <div class="content">
+        <div class="section-header"><span>🦋</span> Basic Information</div>
+        <div class="field"><span class="label">Age</span><span class="value">19 Years Old</span></div>
+        <div class="field"><span class="label">Birthday</span><span class="value">Febuary 16, 2007</span></div>
+        <div class="field"><span class="label">Birth Place</span><span class="value">Binangonan, Rizal</span></div>
+         <div class="field"><span class="label">Crush</span><span class="value"><span class="crush-pill">Lebron</span></span></div>
+        <div class="section-header"><span>✨</span> Hobbies & Skills</div>
+        <div class="field"><span class="label">Primary Hobby</span><span class="value">Watching movies, eating, and listening to music</span></div>
+        <div class="field"><span class="label">Talents</span><span class="value">Singing</span></div>
+        <div class="section-header"><span>👩🏻‍🍳</span> Career Aspirations</div>
+        <div class="field full"><span class="label">Dream Course</span><span class="value" style="color:var(--accent-dark); font-size:18px;">B.S in Hospitality Management</span></div>
+        <div class="highlight-box"><strong>I chose BSHM because I am passionate about serving people. I have always been interested in hotels, restaurants, and events, and I want to learn the skills needed to succeed in this industry. I believe this course will help me grow professionally and personally while preparing me for a stable career.</div>
+        <div class="section-header"><span>🏠</span> Family</div>
+          <div class="field"><span class="label">Father / Work</span><span class="value">Morell A Paralejas – Welder </span></div>
+        <div class="field"><span class="label">Mother / Work</span><span class="value">Michelle P. Paralejas — Domestic Helper</span></div>
+    </div>
+</div>
+
+<!-- JASPHER -->
+<div class="profile-container theme-blue">
+    <div class="sidebar" data-name="Jaspher S. Regnim Jr.">
+         <div class="sidebar">
+            <div class="monogram-circle">JR</div>
+        <h1>Jaspher S. Regnim Jr.</h1>
+        <p>BSHM Student</p>
+        <div class="motto-box">“If you can dream it, you can do it.”</div>
+        <div style="margin-top:auto; padding-top:30px; font-size:12px; opacity:0.8;">📍75 E. Panganiban St., Brgy. Dalig, Antipolo City</div>
+    </div>
+    <div class="content">
+        <div class="section-header"><span>🦋</span> Basic Information</div>
+        <div class="field"><span class="label">Age</span><span class="value">20 Years Old</span></div>
+        <div class="field"><span class="label">Birthday</span><span class="value">December 11, 2005</span></div>
+        <div class="field"><span class="label">Birth Place</span><span class="value">Antipolo City</span></div>
+        <div class="section-header"><span>✨</span> Hobbies & Skills</div>
+        <div class="field"><span class="label">Primary Hobby</span><span class="value">Wathing Anime></div>
+        <div class="section-header"><span>🧑🏻‍🍳</span> Career Aspirations</div>
+        <div class="field full"><span class="label">Dream Course</span><span class="value" style="color:var(--accent-dark); font-size:18px;">B.S Hospitality Management</span></div>
+        <div class="highlight-box"><strong>I chose the Bachelor of Science in Hospitality Management because I have the ambition to work in a dynamic industry, such as on cruise ships or in luxury hotels, and travel the world. This field allows me to develop valuable communication skills, cooking skills, and hospitality expertise.</div>
+        <div class="section-header"><span>🏠</span> Family</div>
+        <div class="field"><span class="label">Parents / Work</span><span class="value">Jaspher N. Regnim / May S. Regnim — Business / Housewife</span></div>
+        <div class="field"><span class="label">Crush</span><span class="value"><span class="crush-pill">Belle Marriano</span></span></div>
+    </div>
+</div>
+
+<!-- ALLYSON -->
+<div class="profile-container theme-orange">
+    <div class="sidebar" data-name="Allyson lyn Maramba">
+         <div class="sidebar">
+            <div class="monogram-circle">AM</div>
+        <h1>Allyson lyn Maramba</h1>
+        <p>BSTM Student</p>
+        <div class="motto-box">“Done is better than perfect.”</div>
+        <div style="margin-top:auto; padding-top:30px; font-size:12px; opacity:0.8;">📍Purok 3 Zone1 Mahabang Parang, Angono Rizal</div>
+    </div>
+    <div class="content">
+        <div class="section-header"><span>🦋</span> Basic Information</div>
+        <div class="field"><span class="label">Age</span><span class="value">18 Years Old</span></div>
+        <div class="field"><span class="label">Birth Place</span><span class="value">Parañaque City</span></div>
+        <div class="section-header"><span>✨</span> Hobbies & Skills</div>
+        <div class="field"><span class="label">Primary Hobby</span><span class="value">Reading</span></div>
+        <div class="section-header"><span>✈️</span> Career Aspirations</div>
+        <div class="field full"><span class="label">Dream Course</span><span class="value" style="color:var(--accent-dark); font-size:18px;">B.S Tourism Management</span></div>
+        <div class="highlight-box"><strong>I've chosen to pursue the Bachelor of Science in Tourism Management (BSTM) because it truly feels like a calling I've had since I was a child. Even when I was young, I was always fascinated by maps, travel shows, and stories about different places around the world. This isn't just a random choice; it's something I'm really passionate about and genuinely excited to study.
+ 
+One of the biggest reasons I want to take BSTM is my deep curiosity about different cultures. I love the idea of learning how people live in other countries, understanding their traditions, and maybe even picking up a few words in a new language. I believe that traveling and experiencing these cultures firsthand would be an amazing way to learn and grow as a person. I can't wait to visit new places and see all the famous sights I've only read about in books or seen on TV.
+ 
+Another very important dream for me is to eventually be able to take my family to all these wonderful places. I want to work hard and learn everything I can in BSTM so that one day, I can give them the gift of travel and create unforgettable memories together. I see this course as the first step towards a future where I can explore the world and share those experiences with the people I love most.</div>
+        <div class="section-header"><span>🏠</span> Family</div>
+           <div class="field"><span class="label">Father / Work</span><span class="value">Jaspher N. Regnim – Buissines Man </span></div>
+        <div class="field"><span class="label">Mother / Work</span><span class="value">May S. Regnim — Housewife</span></div>
+    </div>
+  </ span></div>
+    
+         <div class="field"><span class="label">Crush</span><span class="value"><span class="crush-pill">Zenny</span></span></div>
+        
+</body>
+</html>
